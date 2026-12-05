@@ -17,6 +17,6 @@ public class PhoneBook {
     }
 
     public long findByName(String name) {
-        return 0;
+        return byName.get(name);
     }
 }

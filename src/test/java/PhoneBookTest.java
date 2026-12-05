@@ -25,7 +25,6 @@ public class PhoneBookTest {
         long number = 88_001_234_567L;
         String expected = "Petya";
 
-
         //when
         String actual = phoneBook.findByNumber(number);
 
@@ -40,8 +39,6 @@ public class PhoneBookTest {
         //given
         String name = "Petya";
         long expected = 88_001_234_567L;
-
-
 
         //when
         long actual = phoneBook.findByName(name);
