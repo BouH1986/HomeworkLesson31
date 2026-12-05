@@ -32,4 +32,21 @@ public class PhoneBookTest {
         //then
         Assertions.assertEquals(expected, actual);
     }
+
+    @Test
+    public void findByName() {
+        PhoneBook phoneBook = new PhoneBook();
+        phoneBook.add("Petya",88_001_234_567L);
+        //given
+        String name = "Petya";
+        long expected = 88_001_234_567L;
+
+
+
+        //when
+        long actual = phoneBook.findByName(name);
+
+        //then
+        Assertions.assertEquals(expected, actual);
+    }
 }
