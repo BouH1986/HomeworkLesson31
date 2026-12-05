@@ -8,5 +8,6 @@ public class Main {
         System.out.println("Имя по номеру=" + s);
         long l = phoneBook.findByName("Vasya");
         System.out.println("Номер по имени=" + l);
+        System.out.println(phoneBook.printAllNames());
     }
 }

@@ -1,10 +1,11 @@
 import java.util.HashMap;
 import java.util.Map;
+import java.util.TreeMap;
 
 public class PhoneBook {
 
-    private final Map<String, Long> byName = new HashMap<>();
-    private final Map<Long, String> byNumber = new HashMap<>();
+    private final Map<String, Long> byName = new TreeMap<>();
+    private final Map<Long, String> byNumber = new TreeMap<>();
 
     public int add(String name, long number) {
         byName.put(name, number);
@@ -21,6 +22,6 @@ public class PhoneBook {
     }
 
     public String printAllNames(){
-        return null;
+        return byName.keySet().toString();
     }
 }

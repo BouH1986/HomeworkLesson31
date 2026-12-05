@@ -50,10 +50,10 @@ public class PhoneBookTest {
     @Test
     public void printAllNames() {
         PhoneBook phoneBook = new PhoneBook();
+        phoneBook.add("Vasya", 88_002_345_678L);
         phoneBook.add("Petya", 88_001_234_567L);
-        phoneBook.add("Vasya", 88002345678L);
         //given
-        String expected = "Vasya, Petya";
+        String expected = "[Petya, Vasya]";
 
         //when
         String actual = phoneBook.printAllNames();
