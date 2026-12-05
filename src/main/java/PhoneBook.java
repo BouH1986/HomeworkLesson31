@@ -19,4 +19,8 @@ public class PhoneBook {
     public long findByName(String name) {
         return byName.get(name);
     }
+
+    public String printAllNames(){
+        return null;
+    }
 }
