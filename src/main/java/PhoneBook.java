@@ -3,14 +3,16 @@ import java.util.Map;
 
 public class PhoneBook {
 
-    private final Map<String, Long> map = new HashMap<>();
+    private final Map<String, Long> byName = new HashMap<>();
+    private final Map<Long, String> byNumber = new HashMap<>();
 
     public int add(String name, long number) {
-        map.put(name, number);
-        return map.size();
+        byName.put(name, number);
+        byNumber.put(number, name);
+        return byName.size();
     }
 
-    public String findByNumber(long number){
-        return null;
+    public String findByNumber(long number) {
+        return byNumber.get(number);
     }
 }
